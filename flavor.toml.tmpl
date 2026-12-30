@@ -1,0 +1,147 @@
+---
+output: flynt-{{ .variant }}.toml
+---
+{{- $label := "Dark" }}{{- if eq .variant "light" }}{{- $label = "Light" }}{{- end -}}
+# Flynt {{ $label }} flavor for Yazi
+# https://github.com/flynt-theme/flynt-yazi
+
+[mgr]
+cwd = { fg = "{{ .amber }}", bold = true }
+
+# Find
+find_keyword  = { fg = "{{ .bg }}", bg = "{{ .amber }}", bold = true }
+find_position = { fg = "{{ .plum }}", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "{{ .delft }}", italic = true }
+
+# Marker
+marker_copied   = { fg = "{{ .moss }}", bg = "{{ .moss }}" }
+marker_cut      = { fg = "{{ .clay }}", bg = "{{ .clay }}" }
+marker_marked   = { fg = "{{ .delft }}", bg = "{{ .delft }}" }
+marker_selected = { fg = "{{ .amber }}", bg = "{{ .amber }}" }
+
+# Count
+count_copied   = { fg = "{{ .bg }}", bg = "{{ .moss }}" }
+count_cut      = { fg = "{{ .bg }}", bg = "{{ .clay }}" }
+count_selected = { fg = "{{ .bg }}", bg = "{{ .amber }}" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "{{ .bg4 }}" }
+
+[tabs]
+active   = { fg = "{{ .bg }}", bg = "{{ .amber }}", bold = true }
+inactive = { fg = "{{ .tx3 }}", bg = "{{ .bg2 }}" }
+
+[mode]
+normal_main = { fg = "{{ .bg }}", bg = "{{ .amber }}", bold = true }
+normal_alt  = { fg = "{{ .amber }}", bg = "{{ .bg3 }}" }
+
+select_main = { fg = "{{ .bg }}", bg = "{{ .moss }}", bold = true }
+select_alt  = { fg = "{{ .moss }}", bg = "{{ .bg3 }}" }
+
+unset_main = { fg = "{{ .bg }}", bg = "{{ .ember }}", bold = true }
+unset_alt  = { fg = "{{ .ember }}", bg = "{{ .bg3 }}" }
+
+[status]
+overall = { fg = "{{ .tx2 }}", bg = "{{ .bg2 }}" }
+
+# Permissions
+perm_sep   = { fg = "{{ .tx5 }}" }
+perm_type  = { fg = "{{ .moss }}" }
+perm_read  = { fg = "{{ .amber }}" }
+perm_write = { fg = "{{ .ember }}" }
+perm_exec  = { fg = "{{ .teal }}" }
+
+# Progress
+progress_label  = { fg = "{{ .tx }}", bold = true }
+progress_normal = { fg = "{{ .moss }}", bg = "{{ .bg3 }}" }
+progress_error  = { fg = "{{ .bg }}", bg = "{{ .ember }}" }
+
+[which]
+border          = { fg = "{{ .amber }}" }
+cols            = 3
+mask            = { bg = "{{ .bg2 }}" }
+cand            = { fg = "{{ .amber }}", bold = true }
+rest            = { fg = "{{ .tx4 }}" }
+desc            = { fg = "{{ .tx2 }}" }
+separator       = " -> "
+separator_style = { fg = "{{ .tx5 }}" }
+
+[confirm]
+border  = { fg = "{{ .amber }}" }
+title   = { fg = "{{ .amber }}", bold = true }
+body    = { fg = "{{ .tx2 }}" }
+list    = { fg = "{{ .tx3 }}" }
+btn_yes = { fg = "{{ .bg }}", bg = "{{ .ember }}", bold = true }
+btn_no  = { fg = "{{ .tx2 }}", bg = "{{ .bg3 }}" }
+
+[spot]
+border   = { fg = "{{ .amber }}" }
+title    = { fg = "{{ .amber }}", bold = true }
+tbl_col  = { fg = "{{ .tx3 }}" }
+tbl_cell = { fg = "{{ .tx }}", bg = "{{ .bg3 }}" }
+
+[notify]
+title_info  = { fg = "{{ .moss }}", bold = true }
+title_warn  = { fg = "{{ .clay }}", bold = true }
+title_error = { fg = "{{ .ember }}", bold = true }
+
+[pick]
+border   = { fg = "{{ .amber }}" }
+active   = { fg = "{{ .amber }}", bg = "{{ .bg3 }}", bold = true }
+inactive = { fg = "{{ .tx2 }}" }
+
+[input]
+border   = { fg = "{{ .amber }}" }
+title    = { fg = "{{ .tx }}" }
+value    = { fg = "{{ .tx2 }}" }
+hint     = { fg = "{{ .tx4 }}", italic = true }
+selected = { fg = "{{ .tx }}", bg = "{{ .bg4 }}" }
+
+[cmp]
+border   = { fg = "{{ .amber }}" }
+active   = { fg = "{{ .bg }}", bg = "{{ .amber }}", bold = true }
+inactive = { fg = "{{ .tx2 }}" }
+
+[tasks]
+border  = { fg = "{{ .amber }}" }
+title   = { fg = "{{ .tx }}" }
+hovered = { fg = "{{ .amber }}", bg = "{{ .bg3 }}", bold = true }
+
+[help]
+on      = { fg = "{{ .amber }}" }
+run     = { fg = "{{ .teal }}" }
+desc    = { fg = "{{ .tx3 }}" }
+hovered = { fg = "{{ .tx }}", bg = "{{ .bg3 }}", bold = true }
+footer  = { fg = "{{ .tx3 }}", bg = "{{ .bg2 }}" }
+
+[filetype]
+rules = [
+	# Images
+	{ mime = "**/image/*", fg = "{{ .delft }}" },
+
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "{{ .teal }}" },
+
+	# Archives
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "{{ .plum }}" },
+
+	# Documents
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "{{ .fern }}" },
+
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "{{ .tx5 }}" },
+
+	# Special files
+	{ url = "*", is = "orphan", fg = "{{ .ember }}", bg = "{{ .bg3 }}" },
+	{ url = "*", is = "link", fg = "{{ .delft }}" },
+	{ url = "*", is = "exec", fg = "{{ .teal }}" },
+	{ url = "*", is = "dummy", fg = "{{ .bg }}", bg = "{{ .ember }}" },
+	{ url = "*/", is = "dummy", fg = "{{ .bg }}", bg = "{{ .ember }}" },
+
+	# Fallback
+	{ url = "*/", fg = "{{ .moss }}", bold = true },
+	{ url = "*", fg = "{{ .tx2 }}" },
+]

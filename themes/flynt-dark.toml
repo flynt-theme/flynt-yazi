@@ -1,0 +1,143 @@
+# Flynt Dark flavor for Yazi
+# https://github.com/flynt-theme/flynt-yazi
+
+[mgr]
+cwd = { fg = "#D59C3A", bold = true }
+
+# Find
+find_keyword  = { fg = "#100E0C", bg = "#D59C3A", bold = true }
+find_position = { fg = "#B874AB", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "#5B9AC2", italic = true }
+
+# Marker
+marker_copied   = { fg = "#9EA651", bg = "#9EA651" }
+marker_cut      = { fg = "#D57F4D", bg = "#D57F4D" }
+marker_marked   = { fg = "#5B9AC2", bg = "#5B9AC2" }
+marker_selected = { fg = "#D59C3A", bg = "#D59C3A" }
+
+# Count
+count_copied   = { fg = "#100E0C", bg = "#9EA651" }
+count_cut      = { fg = "#100E0C", bg = "#D57F4D" }
+count_selected = { fg = "#100E0C", bg = "#D59C3A" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#322F2B" }
+
+[tabs]
+active   = { fg = "#100E0C", bg = "#D59C3A", bold = true }
+inactive = { fg = "#A89A88", bg = "#1C1916" }
+
+[mode]
+normal_main = { fg = "#100E0C", bg = "#D59C3A", bold = true }
+normal_alt  = { fg = "#D59C3A", bg = "#26231F" }
+
+select_main = { fg = "#100E0C", bg = "#9EA651", bold = true }
+select_alt  = { fg = "#9EA651", bg = "#26231F" }
+
+unset_main = { fg = "#100E0C", bg = "#DB5A49", bold = true }
+unset_alt  = { fg = "#DB5A49", bg = "#26231F" }
+
+[status]
+overall = { fg = "#D8CEBC", bg = "#1C1916" }
+
+# Permissions
+perm_sep   = { fg = "#6C6155" }
+perm_type  = { fg = "#9EA651" }
+perm_read  = { fg = "#D59C3A" }
+perm_write = { fg = "#DB5A49" }
+perm_exec  = { fg = "#50A69D" }
+
+# Progress
+progress_label  = { fg = "#F5EDD8", bold = true }
+progress_normal = { fg = "#9EA651", bg = "#26231F" }
+progress_error  = { fg = "#100E0C", bg = "#DB5A49" }
+
+[which]
+border          = { fg = "#D59C3A" }
+cols            = 3
+mask            = { bg = "#1C1916" }
+cand            = { fg = "#D59C3A", bold = true }
+rest            = { fg = "#887768" }
+desc            = { fg = "#D8CEBC" }
+separator       = " -> "
+separator_style = { fg = "#6C6155" }
+
+[confirm]
+border  = { fg = "#D59C3A" }
+title   = { fg = "#D59C3A", bold = true }
+body    = { fg = "#D8CEBC" }
+list    = { fg = "#A89A88" }
+btn_yes = { fg = "#100E0C", bg = "#DB5A49", bold = true }
+btn_no  = { fg = "#D8CEBC", bg = "#26231F" }
+
+[spot]
+border   = { fg = "#D59C3A" }
+title    = { fg = "#D59C3A", bold = true }
+tbl_col  = { fg = "#A89A88" }
+tbl_cell = { fg = "#F5EDD8", bg = "#26231F" }
+
+[notify]
+title_info  = { fg = "#9EA651", bold = true }
+title_warn  = { fg = "#D57F4D", bold = true }
+title_error = { fg = "#DB5A49", bold = true }
+
+[pick]
+border   = { fg = "#D59C3A" }
+active   = { fg = "#D59C3A", bg = "#26231F", bold = true }
+inactive = { fg = "#D8CEBC" }
+
+[input]
+border   = { fg = "#D59C3A" }
+title    = { fg = "#F5EDD8" }
+value    = { fg = "#D8CEBC" }
+hint     = { fg = "#887768", italic = true }
+selected = { fg = "#F5EDD8", bg = "#322F2B" }
+
+[cmp]
+border   = { fg = "#D59C3A" }
+active   = { fg = "#100E0C", bg = "#D59C3A", bold = true }
+inactive = { fg = "#D8CEBC" }
+
+[tasks]
+border  = { fg = "#D59C3A" }
+title   = { fg = "#F5EDD8" }
+hovered = { fg = "#D59C3A", bg = "#26231F", bold = true }
+
+[help]
+on      = { fg = "#D59C3A" }
+run     = { fg = "#50A69D" }
+desc    = { fg = "#A89A88" }
+hovered = { fg = "#F5EDD8", bg = "#26231F", bold = true }
+footer  = { fg = "#A89A88", bg = "#1C1916" }
+
+[filetype]
+rules = [
+	# Images
+	{ mime = "**/image/*", fg = "#5B9AC2" },
+
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#50A69D" },
+
+	# Archives
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#B874AB" },
+
+	# Documents
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#66AA79" },
+
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#6C6155" },
+
+	# Special files
+	{ url = "*", is = "orphan", fg = "#DB5A49", bg = "#26231F" },
+	{ url = "*", is = "link", fg = "#5B9AC2" },
+	{ url = "*", is = "exec", fg = "#50A69D" },
+	{ url = "*", is = "dummy", fg = "#100E0C", bg = "#DB5A49" },
+	{ url = "*/", is = "dummy", fg = "#100E0C", bg = "#DB5A49" },
+
+	# Fallback
+	{ url = "*/", fg = "#9EA651", bold = true },
+	{ url = "*", fg = "#D8CEBC" },
+]
