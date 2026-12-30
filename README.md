@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Yazi](https://yazi-rs.github.io).
 
+
+![Flynt dark and light](assets/screenshot.png)
 ## Install
 
 ### Using `ya pkg`
