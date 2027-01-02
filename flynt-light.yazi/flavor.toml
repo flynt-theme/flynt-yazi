@@ -2,10 +2,10 @@
 # https://github.com/flynt-theme/flynt-yazi
 
 [mgr]
-cwd = { fg = "#8B5F05", bold = true }
+cwd = { fg = "#8E6105", bold = true }
 
 # Find
-find_keyword  = { fg = "#FAF6E9", bg = "#8B5F05", bold = true }
+find_keyword  = { fg = "#FAF6E9", bg = "#8E6105", bold = true }
 find_position = { fg = "#803F75", bg = "reset", bold = true, italic = true }
 
 # Symlink
@@ -15,24 +15,24 @@ symlink_target = { fg = "#236489", italic = true }
 marker_copied   = { fg = "#636912", bg = "#636912" }
 marker_cut      = { fg = "#9D4C14", bg = "#9D4C14" }
 marker_marked   = { fg = "#236489", bg = "#236489" }
-marker_selected = { fg = "#8B5F05", bg = "#8B5F05" }
+marker_selected = { fg = "#8E6105", bg = "#8E6105" }
 
 # Count
 count_copied   = { fg = "#FAF6E9", bg = "#636912" }
 count_cut      = { fg = "#FAF6E9", bg = "#9D4C14" }
-count_selected = { fg = "#FAF6E9", bg = "#8B5F05" }
+count_selected = { fg = "#FAF6E9", bg = "#8E6105" }
 
 # Border
 border_symbol = "│"
 border_style  = { fg = "#D2CCBC" }
 
 [tabs]
-active   = { fg = "#FAF6E9", bg = "#8B5F05", bold = true }
+active   = { fg = "#FAF6E9", bg = "#8E6105", bold = true }
 inactive = { fg = "#6A5C4C", bg = "#EFEAD9" }
 
 [mode]
-normal_main = { fg = "#FAF6E9", bg = "#8B5F05", bold = true }
-normal_alt  = { fg = "#8B5F05", bg = "#E2DCCB" }
+normal_main = { fg = "#FAF6E9", bg = "#8E6105", bold = true }
+normal_alt  = { fg = "#8E6105", bg = "#E2DCCB" }
 
 select_main = { fg = "#FAF6E9", bg = "#636912", bold = true }
 select_alt  = { fg = "#636912", bg = "#E2DCCB" }
@@ -46,7 +46,7 @@ overall = { fg = "#3D3228", bg = "#EFEAD9" }
 # Permissions
 perm_sep   = { fg = "#948877" }
 perm_type  = { fg = "#636912" }
-perm_read  = { fg = "#8B5F05" }
+perm_read  = { fg = "#8E6105" }
 perm_write = { fg = "#A7281B" }
 perm_exec  = { fg = "#056C65" }
 
@@ -56,26 +56,26 @@ progress_normal = { fg = "#636912", bg = "#E2DCCB" }
 progress_error  = { fg = "#FAF6E9", bg = "#A7281B" }
 
 [which]
-border          = { fg = "#8B5F05" }
+border          = { fg = "#8E6105" }
 cols            = 3
 mask            = { bg = "#EFEAD9" }
-cand            = { fg = "#8B5F05", bold = true }
+cand            = { fg = "#8E6105", bold = true }
 rest            = { fg = "#7F705F" }
 desc            = { fg = "#3D3228" }
 separator       = " -> "
 separator_style = { fg = "#948877" }
 
 [confirm]
-border  = { fg = "#8B5F05" }
-title   = { fg = "#8B5F05", bold = true }
+border  = { fg = "#8E6105" }
+title   = { fg = "#8E6105", bold = true }
 body    = { fg = "#3D3228" }
 list    = { fg = "#6A5C4C" }
 btn_yes = { fg = "#FAF6E9", bg = "#A7281B", bold = true }
 btn_no  = { fg = "#3D3228", bg = "#E2DCCB" }
 
 [spot]
-border   = { fg = "#8B5F05" }
-title    = { fg = "#8B5F05", bold = true }
+border   = { fg = "#8E6105" }
+title    = { fg = "#8E6105", bold = true }
 tbl_col  = { fg = "#6A5C4C" }
 tbl_cell = { fg = "#1A1512", bg = "#E2DCCB" }
 
@@ -85,29 +85,29 @@ title_warn  = { fg = "#9D4C14", bold = true }
 title_error = { fg = "#A7281B", bold = true }
 
 [pick]
-border   = { fg = "#8B5F05" }
-active   = { fg = "#8B5F05", bg = "#E2DCCB", bold = true }
+border   = { fg = "#8E6105" }
+active   = { fg = "#8E6105", bg = "#E2DCCB", bold = true }
 inactive = { fg = "#3D3228" }
 
 [input]
-border   = { fg = "#8B5F05" }
+border   = { fg = "#8E6105" }
 title    = { fg = "#1A1512" }
 value    = { fg = "#3D3228" }
 hint     = { fg = "#7F705F", italic = true }
 selected = { fg = "#1A1512", bg = "#D2CCBC" }
 
 [cmp]
-border   = { fg = "#8B5F05" }
-active   = { fg = "#FAF6E9", bg = "#8B5F05", bold = true }
+border   = { fg = "#8E6105" }
+active   = { fg = "#FAF6E9", bg = "#8E6105", bold = true }
 inactive = { fg = "#3D3228" }
 
 [tasks]
-border  = { fg = "#8B5F05" }
+border  = { fg = "#8E6105" }
 title   = { fg = "#1A1512" }
-hovered = { fg = "#8B5F05", bg = "#E2DCCB", bold = true }
+hovered = { fg = "#8E6105", bg = "#E2DCCB", bold = true }
 
 [help]
-on      = { fg = "#8B5F05" }
+on      = { fg = "#8E6105" }
 run     = { fg = "#056C65" }
 desc    = { fg = "#6A5C4C" }
 hovered = { fg = "#1A1512", bg = "#E2DCCB", bold = true }
